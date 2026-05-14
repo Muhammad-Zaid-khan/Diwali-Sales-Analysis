@@ -51,5 +51,4 @@ diwali-sales-analysis/
 └── README.md
 
 ## 👨‍💻 Author
-**Your Name**
-[![GitHub](https://img.shields.io/badge/GitHub-yourusername-black)](https://github.com/yourusername)
+Muhammad Zaid
